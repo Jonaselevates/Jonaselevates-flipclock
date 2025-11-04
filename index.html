@@ -1,0 +1,23 @@
+
+  </style>
+</head>
+<body>
+  <iframe id="flipclock" src="https://flipclock.app/embed" allowfullscreen></iframe>
+  <button id="fullscreenBtn">Vollbild</button>
+
+  <script>
+    const btn = document.getElementById('fullscreenBtn');
+    const iframe = document.getElementById('flipclock');
+
+    btn.addEventListener('click', () => {
+      if (iframe.requestFullscreen) {
+        iframe.requestFullscreen();
+      } else if (iframe.webkitRequestFullscreen) { /* Safari/Chrome */
+        iframe.webkitRequestFullscreen();
+      } else if (iframe.msRequestFullscreen) { /* IE/Edge */
+        iframe.msRequestFullscreen();
+      }
+    });
+  </script>
+</body>
+</html>
